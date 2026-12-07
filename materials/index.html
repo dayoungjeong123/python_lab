@@ -76,7 +76,50 @@ footer.credit b{color:var(--ink)}
 <script>
 // 학습지 목록은 list.json에서 읽어요. 새 학습지를 올리면 이 폴더에 PDF를 넣고 list.json에 한 줄 추가하면 돼요.
 const FALLBACK=[
-  {file:'(8)리스트와 중첩 제어구조.pdf',no:'(8)',title:'리스트와 중첩 제어구조',unit:'Ⅲ. 알고리즘과 프로그래밍',desc:'리스트 · 인덱스 · len · append · 슬라이싱, for 안에 if · while 안에 if · for 안에 for, 문제 1~4, (도전)문제 5',lab:'../for2/index.html'}
+ {
+  "file": "(2)자료형과 변수.pdf",
+  "no": "(2)",
+  "title": "자료형과 변수",
+  "unit": "Ⅲ. 알고리즘과 프로그래밍",
+  "desc": "파이썬 맛보기, 자료형(int · float · str · bool)과 type(), 연산자, 형 변환, 변수"
+ },
+ {
+  "file": "(3)출력 print.pdf",
+  "no": "(3)",
+  "title": "출력 print()",
+  "unit": "Ⅲ. 알고리즘과 프로그래밍",
+  "desc": "print() 기본 규칙, 쉼표(,)와 +로 연결하기, 여러 줄 출력, sep과 end"
+ },
+ {
+  "file": "(4)입력 input.pdf",
+  "no": "(4)",
+  "title": "입력 input()",
+  "unit": "Ⅲ. 알고리즘과 프로그래밍",
+  "desc": "input() 특징, 입력값을 변수에 저장하기, int(input())로 숫자 입력받기"
+ },
+ {
+  "file": "(5)제어구조와 조건문.pdf",
+  "no": "(5)",
+  "title": "제어구조와 조건문",
+  "unit": "Ⅲ. 알고리즘과 프로그래밍",
+  "desc": "제어구조 3가지(순차 · 선택 · 반복), 조건문 if · if-else · if-elif-else"
+ },
+ {
+  "file": "(7)반복문 while.pdf",
+  "no": "(7)",
+  "title": "반복문 while",
+  "unit": "Ⅲ. 알고리즘과 프로그래밍",
+  "desc": "while 형식, for문을 while문으로 바꿔 보기, end, break · continue, 숫자 맞추기 게임",
+  "lab": "../while/index.html"
+ },
+ {
+  "file": "(8)리스트와 중첩 제어구조.pdf",
+  "no": "(8)",
+  "title": "리스트와 중첩 제어구조",
+  "unit": "Ⅲ. 알고리즘과 프로그래밍",
+  "desc": "리스트 · 인덱스 · len · append · 슬라이싱, for 안에 if · while 안에 if · for 안에 for, 문제 1~4, (도전)문제 5",
+  "lab": "../for2/index.html"
+ }
 ];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
